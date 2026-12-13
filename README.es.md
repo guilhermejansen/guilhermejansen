@@ -15,6 +15,12 @@ Desarrollo sistemas de mensajería y agentes de IA. La seguridad de aplicaciones
 
 Más de 490 PRs integrados (2024–2026), la mayoría en repositorios privados.
 
+## Experiencia
+
+- **Conversa Labs · Socio e ingeniero de software · nov 2025–actualidad.** Desarrollé Maestro con Python, FastAPI y LangGraph. Se detiene cuando una persona toma el control de la conversación y comprueba que las acciones que la IA comunica al cliente se hayan ejecutado.
+- **Setup Automatizado · Fundador e ingeniero de software sénior · mar 2024–actualidad.** Para FunnelChat, cliente desde agosto de 2025, desarrollé la capa de API de WhatsApp en Go, añadí reintentos para entregas fallidas de webhooks y lideré la migración de AWS a Kubernetes en Oracle Cloud.
+- **Experiencia anterior.** Desarrollé aplicaciones web para Five Performance Digital (2023–2024) y trabajé en el desarrollo front-end en Kunst Digital (2019–2020).
+
 ## Trabajo seleccionado
 
 - [FunnelChat: entrega de eventos, recuperación y autorización del navegador](https://guilhermejansen.com/es/work/funnelchat/).
@@ -45,4 +51,6 @@ Directos y talleres: [Directo sobre WuzAPI en Mundo AUTOMATIK (2025)](https://ww
 
 [Portfolio](https://guilhermejansen.com/es/) · [LinkedIn](https://www.linkedin.com/in/guilhermejansenoficial/) · [contato@guilhermejansen.com](mailto:contato@guilhermejansen.com)
 
-Interés en puestos en toda España y trabajo en remoto en Europa.
+[Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [Rocketseat](https://app.rocketseat.com.br/me/guilhermejansenoficial) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
+
+Vivo en la provincia de Valencia, España. Busco puestos presenciales o híbridos en toda España y trabajo en remoto en Europa.

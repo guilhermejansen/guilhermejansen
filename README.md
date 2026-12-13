@@ -15,6 +15,12 @@ I build messaging systems and AI agents, with application security and cloud inf
 
 490+ merged PRs (2024–2026), most in private repositories.
 
+## Experience
+
+- **Conversa Labs · Partner and software engineer · Nov 2025–present.** I built Maestro with Python, FastAPI and LangGraph. It pauses when a support agent takes over and checks what the AI tells customers against the actions its tools actually performed.
+- **Setup Automatizado · Founder and senior software engineer · Mar 2024–present.** For FunnelChat, a client since August 2025, I built the Go API layer for WhatsApp, added retries for failed webhooks and led the migration from AWS to Kubernetes on Oracle Cloud.
+- **Earlier work.** I developed web applications for Five Performance Digital (2023–2024) and worked on front-end development at Kunst Digital (2019–2020).
+
 ## Selected work
 
 - [FunnelChat: event delivery, recovery and browser authorization](https://guilhermejansen.com/work/funnelchat/).
@@ -45,4 +51,6 @@ Livestreams and workshops: [WuzAPI live session on Mundo AUTOMATIK (2025)](https
 
 [Portfolio](https://guilhermejansen.com/) · [LinkedIn](https://www.linkedin.com/in/guilhermejansenoficial/) · [contato@guilhermejansen.com](mailto:contato@guilhermejansen.com)
 
-Open to roles throughout Spain and remote opportunities in Europe.
+[Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [Rocketseat](https://app.rocketseat.com.br/me/guilhermejansenoficial) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
+
+I live in the province of Valencia, Spain. I’m open to on-site and hybrid roles across Spain and remote work in Europe.
