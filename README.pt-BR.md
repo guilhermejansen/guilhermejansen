@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark-v3.webp">
-  <img src="assets/profile-banner-light-v3.webp" alt="Senior Software Engineer · AI Engineer. Full-stack engineering. Applied AI. guilhermejansen.com" width="100%">
+  <img src="assets/profile-banner-light-v3.webp" alt="Engenheiro de software sênior e engenheiro de IA. Desenvolvimento full stack e IA aplicada. guilhermejansen.com" width="100%">
 </picture>
 
 # Guilherme Jansen
@@ -17,9 +17,10 @@ Mais de 490 PRs integrados (2024–2026), a maioria em repositórios privados.
 
 ## Experiência
 
-- **Conversa Labs · Sócio e engenheiro de software · nov 2025–atual.** Desenvolvi o Maestro com Python, FastAPI e LangGraph. Ele pausa quando uma pessoa assume o atendimento e confere se as ações que a IA diz ter realizado foram de fato executadas.
+- **Conversa Labs · Sócio e engenheiro de software sênior · nov 2025–atual.** Desenvolvi o Maestro com Python, FastAPI e LangGraph. Ele pausa quando uma pessoa assume o atendimento e confere se as ações que a IA diz ter realizado foram de fato executadas.
 - **Setup Automatizado · Fundador e engenheiro de software sênior · mar 2024–atual.** Para a FunnelChat, cliente desde agosto de 2025, desenvolvi a camada de API de WhatsApp em Go, implementei novas tentativas de entrega de webhooks em caso de falha e liderei a migração da AWS para Kubernetes na Oracle Cloud.
-- **Experiência anterior.** Desenvolvi aplicações web para a Five Performance Digital (2023–2024) e trabalhei com front-end na Kunst Digital (2019–2020).
+- **Five Performance Digital · Desenvolvedor web (prestação de serviços) · mar 2023–mar 2024.** Desenvolvi aplicações web para a agência.
+- **Kunst Digital · Desenvolvedor front-end · nov 2019–nov 2020.** Trabalhei nas interfaces dos projetos web do estúdio.
 
 ## Trabalhos selecionados
 
@@ -54,3 +55,5 @@ Lives e workshops: [Live sobre WuzAPI no Mundo AUTOMATIK (2025)](https://www.you
 [Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [Rocketseat](https://app.rocketseat.com.br/me/guilhermejansenoficial) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
 
 Moro na província de Valência, Espanha. Busco vagas presenciais ou híbridas em toda a Espanha e oportunidades remotas na Europa.
+
+Português é minha língua materna. Meu inglês e meu espanhol estão no nível A2.
