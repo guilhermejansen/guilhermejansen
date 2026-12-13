@@ -52,7 +52,7 @@ Directos y talleres: [Directo sobre WuzAPI en Mundo AUTOMATIK (2025)](https://ww
 
 [Portafolio](https://guilhermejansen.com/es/) · [LinkedIn](https://www.linkedin.com/in/guilhermejansenoficial/) · [contato@guilhermejansen.com](mailto:contato@guilhermejansen.com)
 
-[Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [Rocketseat](https://app.rocketseat.com.br/me/guilhermejansenoficial) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
+[Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
 
 Vivo en la provincia de Valencia, España. Busco puestos presenciales o híbridos en toda España y trabajo en remoto en Europa.
 

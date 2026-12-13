@@ -52,7 +52,7 @@ Lives e workshops: [Live sobre WuzAPI no Mundo AUTOMATIK (2025)](https://www.you
 
 [Portfólio](https://guilhermejansen.com/pt/) · [LinkedIn](https://www.linkedin.com/in/guilhermejansenoficial/) · [contato@guilhermejansen.com](mailto:contato@guilhermejansen.com)
 
-[Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [Rocketseat](https://app.rocketseat.com.br/me/guilhermejansenoficial) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
+[Stack Overflow](https://stackoverflow.com/users/6296163/guilherme-jansen) · [X](https://x.com/gjansenoficial) · [Linktree](https://linktr.ee/guilhermejansenoficial)
 
 Moro na província de Valência, Espanha. Busco vagas presenciais ou híbridas em toda a Espanha e oportunidades remotas na Europa.
 
