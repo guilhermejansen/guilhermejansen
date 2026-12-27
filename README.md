@@ -17,7 +17,7 @@ I build messaging systems and AI agents, with application security and cloud inf
 
 ## Experience
 
-- **Conversa Labs · Partner and senior software engineer · Nov 2025–present.** I built Maestro with Python, FastAPI and LangGraph. It pauses when a support agent takes over and checks what the AI tells customers against the actions its tools actually performed.
+- **Conversa Labs · Partner and senior software engineer · Nov 2025–present.** I built Maestro, an AI agent service in Python, FastAPI and LangGraph that answers from a knowledge base with hybrid search (RAG). It pauses when a support agent takes over and checks what the AI tells customers against the actions its tools actually performed. I also built the platform's MCP server, with OAuth 2.1.
 - **Setup Automatizado · Founder and senior software engineer · Mar 2024–present.** For FunnelChat, a client since August 2025, I built the Go API layer for WhatsApp, added retries for failed webhooks and led the migration from AWS to Kubernetes on Oracle Cloud.
 - **Five Performance Digital · Web developer (contract) · Mar 2023–Mar 2024.** I developed web applications for the agency.
 - **Kunst Digital · Front-end developer · Nov 2019–Nov 2020.** I worked on the front end of web projects for the studio.
@@ -37,6 +37,7 @@ Merged contributions: WuzAPI #70, #73, #77; Horizon #5484. Better Auth Waitlist 
 - [HSM/Stellar demo · merged collaboration](https://github.com/alexandregomes3112/hsm-stellar-demo/pull/1): Contributed to a NestJS backend and React interface migration in a demonstration. PR #1 was merged on 6 September 2025.
 - [Traycer AI · acknowledged technical investigation](https://github.com/traycerai/traycer/issues/3366#issuecomment-6868084938): Investigated host memory consumption and responsiveness. A maintainer acknowledged the reports and confirmed fixes in version 1.5.4 based on the submitted data. The fixes cover file publication, repeated checks and chat-history writes.
 - [Whatsmeow · upstream proposals and fork patches](https://github.com/guilhermejansen/whatsmeow): Submitted upstream proposals for membership-request notifications and privacy-token mapping. The patches are also available in my public fork.
+- [n8n community nodes](https://www.npmjs.com/~guilhermejansenoficial): Published n8n-nodes-wuzapi and n8n-nodes-zuckzapgo on npm in 2025, so n8n workflows can call WhatsApp APIs.
 
 Public code: [Better Auth Waitlist](https://github.com/guilhermejansen/better-auth-waitlist) · [WhatsApp Flows Server](https://github.com/guilhermejansen/whatsapp-flows-server) · [Media conversion API](https://github.com/guilhermejansen/whats-convert-api) · [Workshop code](https://github.com/guilhermejansen/aula-whatsapp-openai).
 

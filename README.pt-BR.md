@@ -17,7 +17,7 @@ Mais de 490 PRs integrados (2024–2026), a maioria em repositórios privados.
 
 ## Experiência
 
-- **Conversa Labs · Sócio e engenheiro de software sênior · nov 2025–atual.** Desenvolvi o Maestro com Python, FastAPI e LangGraph. Ele pausa quando uma pessoa assume o atendimento e confere se as ações que a IA diz ter realizado foram de fato executadas.
+- **Conversa Labs · Sócio e engenheiro de software sênior · nov 2025–atual.** Desenvolvi o Maestro, um serviço de agentes de IA em Python, FastAPI e LangGraph que responde a partir de uma base de conhecimento com busca híbrida (RAG). Ele pausa quando uma pessoa assume o atendimento e confere se as ações que a IA diz ter realizado foram de fato executadas. Também desenvolvi o servidor MCP da plataforma, com OAuth 2.1.
 - **Setup Automatizado · Fundador e engenheiro de software sênior · mar 2024–atual.** Para a FunnelChat, cliente desde agosto de 2025, desenvolvi a camada de API de WhatsApp em Go, implementei novas tentativas de entrega de webhooks em caso de falha e liderei a migração da AWS para Kubernetes na Oracle Cloud.
 - **Five Performance Digital · Desenvolvedor web (prestação de serviços) · mar 2023–mar 2024.** Desenvolvi aplicações web para a agência.
 - **Kunst Digital · Desenvolvedor front-end · nov 2019–nov 2020.** Trabalhei nas interfaces dos projetos web do estúdio.
@@ -37,6 +37,7 @@ Contribuições integradas: WuzAPI #70, #73 e #77; Horizon #5484. Better Auth Wa
 - [Demonstração HSM/Stellar · colaboração integrada](https://github.com/alexandregomes3112/hsm-stellar-demo/pull/1): Contribuí com uma migração de backend NestJS e interface React em uma demonstração. O PR #1 foi integrado em 6 de setembro de 2025.
 - [Traycer AI · investigação técnica reconhecida](https://github.com/traycerai/traycer/issues/3366#issuecomment-6868084938): Investiguei o consumo de memória e a capacidade de resposta do host. Um mantenedor reconheceu os relatórios e confirmou correções na versão 1.5.4 com base nos dados apresentados. As correções abrangem a publicação de arquivos, as verificações repetidas e as gravações do histórico de conversas.
 - [Whatsmeow · propostas ao projeto e patches no fork](https://github.com/guilhermejansen/whatsmeow): Enviei propostas para notificações de solicitações de entrada em grupos e mapeamento de tokens de privacidade. Os patches também estão disponíveis no meu fork público.
+- [Nós da comunidade para n8n](https://www.npmjs.com/~guilhermejansenoficial): Publiquei n8n-nodes-wuzapi e n8n-nodes-zuckzapgo no npm em 2025, para usar APIs de WhatsApp em fluxos do n8n.
 
 Código público: [Better Auth Waitlist](https://github.com/guilhermejansen/better-auth-waitlist) · [WhatsApp Flows Server](https://github.com/guilhermejansen/whatsapp-flows-server) · [API de conversão de mídia](https://github.com/guilhermejansen/whats-convert-api) · [Código das aulas](https://github.com/guilhermejansen/aula-whatsapp-openai).
 
